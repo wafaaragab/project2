@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>bootstrap</title>
+</head>
+<body>
+    <header>
+    <div id="header"></div>
+
+<script>
+  fetch("header.html")
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById("header").innerHTML = data;
+    });
+</script>
+    </header>
+    <main>
+        <main>
+    <div class="start">
+            <h1>Antique Paintings & Collectibles</h1>
+    <p>Explore our curated collection of antique paintings and collectibles, each with a unique story and history.</p>
+    
+    <!-- Example single danger button -->
+<div class="btn-group">
+  <button type="button" class="btn dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+    Sort by: Date
+  </button>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Action</a></li>
+    <li><a class="dropdown-item" href="#">Another action</a></li>
+    <li><a class="dropdown-item" href="#">Something else here</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><a class="dropdown-item" href="#">Separated link</a></li>
+  </ul>
+</div>
+<div class="btn-group">
+  <button type="button" class="btn dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+    Sort by: Price
+  </button>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Action</a></li>
+    <li><a class="dropdown-item" href="#">Another action</a></li>
+    <li><a class="dropdown-item" href="#">Something else here</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><a class="dropdown-item" href="#">Separated link</a></li>
+  </ul>
+</div>
+<div class="btn-group">
+  <button type="button" class="btn dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+    Filter: Category
+  </button>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Action</a></li>
+    <li><a class="dropdown-item" href="#">Another action</a></li>
+    <li><a class="dropdown-item" href="#">Something else here</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><a class="dropdown-item" href="#">Separated link</a></li>
+  </ul>
+</div>
+    </div>
+
+    <div class="photo">
+        <span>
+            <img src="assets/img/WhatsApp Image 2025-10-06 at 3.12.58 PM (1).jpeg" width="150px">
+            <h3>Victorian Landscape painting</h3>
+            <p>oil on canvas,1760s</p>
+        </span>
+        <span>
+            <img src="assets/img/WhatsApp Image 2025-10-06 at 3.12.53 PM.jpeg" width="145px "  >
+            <h4>18th Century Portrait</h4>
+            <p>oil on canvas,1760s</p>
+        </span>
+        <span>
+            <img src="assets/img/WhatsApp Image 2025-10-06 at 3.12.51 PM.jpeg" width="145px " >
+            <h4>Antique Pocket Watch</h4>
+            <p>Swiss made, circa 1900 </p>
+        </span>
+        <span>
+            <img src="assets/img/WhatsApp Image 2025-10-06 at 3.12.51 PM (1).jpeg" width="140px">
+            <h3>Vintage Porcelain Doll</h3>
+            <p>German made, circa 1920</p>
+        </span>
+        <span>
+            <img src="assets/img/WhatsApp Image 2025-10-06 at 3.12.46 PM.jpeg" width="145px " height="190s" >
+            <h3>Art Deco Vase</h3>
+            <p>French design, 1930s</p>
+        </span>
+        <span>
+            <img src="assets/img/WhatsApp Image 2025-10-06 at 3.12.43 PM.jpeg" width="140px">
+            <h3>Edwardian Silverware Set</h3>
+            <p> Sheffield, 1905</p>
+        </span>
+    </div>
+   </main>
+    </main>
+    <footer>
+        <div id="footer">
+            <script>
+                fetch("footer.html")
+                .then(response => response.text())
+                .then(data => {
+                document.getElementById("footer").innerHTML = data;
+    });
+            </script>
+        </div>
+    </footer>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

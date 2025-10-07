@@ -1,0 +1,133 @@
+#img-prof img{
+    width: 50px;
+    height: auto;
+    border-radius: 50%;
+    margin: 5px;
+}
+i{
+    margin: 5px;
+}
+main{
+    width: auto;
+    margin: 20px;
+    padding: 50px;
+    gap: 20px;
+}
+
+.photo{
+        align-items: center;
+    display: grid;
+    grid-template-columns:repeat(auto-fit, minmax(150px ,1fr));
+    gap: 15px;
+    width: 100%;
+    object-fit: cover;
+}
+footer{
+    align-items: center;
+    text-align: center;
+    width: 100%;
+}
+/*footer2*/
+.pagination{
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+.pagination a{
+    font-style: italic;
+    padding: 8px 16px;
+    text-decoration: none;
+    color: black;
+}
+.bracket{
+    font-size: 28px;
+    margin: 0 6px;
+}
+a{
+    text-decoration: none;
+}
+.scind .photopof{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.photopof img{
+    border-radius: 50%;
+}
+
+.ashop{
+    width: 100%;
+    height: 600PX;
+    background-image: url(../img/back.jpeg) ;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+
+}
+.ashop button{
+
+    width: 100px;
+    height: 40px;
+    margin: 13px;
+    background-color: rgb(235, 92, 36);
+    font-size: large;
+    font-weight: bold;
+}
+.photo img{
+    align-items: center;
+    display: grid;
+    grid-template-columns:repeat(auto-fit, minmax(150px ,1fr));
+    gap: 15px;
+    width: 100%;
+    object-fit: cover;
+}
+/*input page6*/
+.orderdiv{
+   display: grid;
+   row-gap: 20px;
+   text-transform: capitalize;
+}
+.orderdiv input{
+    width: 400px;
+    height: 40px;
+    background-color: rgba(97, 95, 93, 0.068);
+    border: none;
+    border-radius: 10px;
+    transition: 0.3s;
+    
+}
+.sc input{
+    width:150px ;
+}
+.orderdiv button{
+    border:2px solid rgba(14, 13, 13, 0.137);
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 30px;
+    background-color: white;
+}
+#orderbtn{
+    background-color: rgb(175, 88, 38);
+    width: 400px;
+    color: aliceblue;
+}
+input:hover{
+    width: 500px ;
+    height: 60px;
+    background-color: rgba(97, 95, 93, 0.486);
+}
+/*page5*/
+.page{
+    
+    width: 100%;
+}
+.page img{
+    width: 80%;
+}

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <title>bootstrap</title>
+</head>
+<body>
+    <header>
+            <div id="header"></div>
+
+<script>
+  fetch("header.html")
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById("header").innerHTML = data;
+    });
+</script> 
+    </header>
+    <main>
+        <nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a class="link-dark link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover " href="#">Painting</a></li>
+    <li class="breadcrumb-item" aria-current="page" ><a class="link-dark link-offset-2 link-underline-opacity-25 link-underline-opacity-100-hover active"   href="#">All Painting</a></li>
+  </ol>
+</nav>
+<h1>All Painting</h1>
+<p>Explore a diverse collection of paintings, from classic masterpieces to contemporary expressions. Find the perfect piece to complement your style and space</p>
+
+<div class="btn-group">
+  <button type="button" class="btn dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+    Style
+  </button>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Action</a></li>
+    <li><a class="dropdown-item" href="#">Another action</a></li>
+    <li><a class="dropdown-item" href="#">Something else here</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><a class="dropdown-item" href="#">Separated link</a></li>
+  </ul>
+</div>
+<div class="btn-group">
+  <button type="button" class="btn dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+    Size
+  </button>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Action</a></li>
+    <li><a class="dropdown-item" href="#">Another action</a></li>
+    <li><a class="dropdown-item" href="#">Something else here</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><a class="dropdown-item" href="#">Separated link</a></li>
+  </ul>
+</div>
+<div class="btn-group">
+  <button type="button" class="btn dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+    Price
+  </button>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Action</a></li>
+    <li><a class="dropdown-item" href="#">Another action</a></li>
+    <li><a class="dropdown-item" href="#">Something else here</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><a class="dropdown-item" href="#">Separated link</a></li>
+  </ul>
+</div>
+<div class="btn-group">
+  <button type="button" class="btn dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+    Artist
+  </button>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">price</a></li>
+    <li><a class="dropdown-item" href="#">Another action</a></li>
+    <li><a class="dropdown-item" href="#">Something else here</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><a class="dropdown-item" href="#">Separated link</a></li>
+  </ul>
+</div>
+<div class="btn-group">
+  <button type="button" class="btn dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
+    Color
+  </button>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">price</a></li>
+    <li><a class="dropdown-item" href="#">Another action</a></li>
+    <li><a class="dropdown-item" href="#">Something else here</a></li>
+    <li><hr class="dropdown-divider"></li>
+    <li><a class="dropdown-item" href="#">Separated link</a></li>
+  </ul>
+</div>
+</div>
+    <div class="photo">
+        <span>
+            <img src="assets/img/WhatsApp Image 2025-10-06 at 3.13.12 PM.jpeg" width="140px">
+            <h3>Abstract Expressionism</h3>
+            <p>Ethan Carter</p>
+        </span>
+        <span>
+            <img src="assets/img/WhatsApp Image 2025-10-06 at 3.12.58 PM (1).jpeg" width="145px " height="150px" >
+            <h3>Impressionist Landscape</h3>
+            <p>Sophia Bennett</p>
+        </span>
+        <span>
+            <img src="assets/img/WhatsApp Image 2025-10-06 at 3.13.26 PM.jpeg" width="145px " height="135px">
+            <h4>Modern Portrait</h4>
+            <p>Oliver Hayes</p>
+        </span>
+        <span>
+            <img src="assets/img/WhatsApp Image 2025-10-06 at 3.13.20 PM.jpeg" width="140px">
+            <h3>Still Life with Fruit</h3>
+            <p>Ava Morgan</p>
+        </span>
+        <span>
+            <img src="assets/img/WhatsApp Image 2025-10-06 at 3.12.58 PM.jpeg" width="145px " height="150px">
+            <h3>Contemporary Cityscape</h3>
+            <p> Liam Foster</p>
+        </span>
+        <span>
+            <img src="assets/img/WhatsApp Image 2025-10-06 at 3.12.58 PM.jpeg" width="140px">
+            <h3>Figurative Study</h3>
+            <p> Isabella Clark</p>
+        </span>
+        <span>
+            <img src="assets/img/WhatsApp Image 2025-10-06 at 3.12.58 PM (1).jpeg" width="145px " height="150px">
+            <h3>Surrealist Composition</h3>
+            <p> Noah Turner</p>
+        </span>
+        <span>
+            <img src="assets/img/back.jpeg" width="145px " height="150px">
+            <h3>Minimalist Design</h3>
+            <p> Mia Cooper</p>
+        </span>
+    </div>
+
+    </main>
+    <footer>    
+        <div id="footer">
+            <script>
+                fetch("footer.html")
+                .then(response => response.text())
+                .then(data => {
+                document.getElementById("footer").innerHTML = data;
+    });
+            </script>
+    </footer>
+
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
